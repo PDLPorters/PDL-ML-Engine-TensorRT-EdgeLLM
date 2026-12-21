@@ -9,7 +9,7 @@ use Scalar::Util qw(blessed);
 use PDL::LiteF;
 use XSLoader;
 
-our $VERSION = '0.016';
+our $VERSION = '0.017';
 XSLoader::load('PDL::ML::Engine::TensorRT::EdgeLLM', $VERSION);
 
 sub engine_name       { return 'tensorrt_edgellm'; }

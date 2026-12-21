@@ -1,5 +1,9 @@
 Revision history for PDL-ML-Engine-TensorRT-EdgeLLM
 
+0.017  2026-12-21
+        - Guard LLMBuilderConfig::useTrtNativeOps via C++17 SFINAE for TensorRT Edge-LLM SDK >= 0.12.
+        - Call trt_edgellm::loadEdgellmPluginLib() in session creation and engine build paths.
+
 0.016  2026-12-19
         - Add async, session, and memory management APIs.
 
